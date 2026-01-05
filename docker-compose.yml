@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  trading-backend:
+    build: .
+    container_name: trading-sdk-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./trading.db:/app/trading.db
+    restart: always
